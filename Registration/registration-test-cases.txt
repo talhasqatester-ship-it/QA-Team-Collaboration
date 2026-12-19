@@ -1,0 +1,15 @@
+TC_REG_001
+Title: Verify registration with valid information
+Expected Result: User should be registered successfully.
+
+TC_REG_002
+Title: Verify registration with an existing email
+Expected Result: An appropriate error message should appear.
+
+TC_REG_003
+Title: Verify registration with an invalid email
+Expected Result: The system should reject the invalid email.
+
+TC_REG_004
+Title: Verify registration with mismatched passwords
+Expected Result: An appropriate validation message should appear.
