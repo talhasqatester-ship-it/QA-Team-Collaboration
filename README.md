@@ -16,6 +16,6 @@ while testing an e-commerce website.
 ## Project Purpose
 To practice test case documentation, bug reporting,
 version control, and team collaboration
-Created by: Talha Zahid
+Created by: Talha Zahid - QA Team Lead
 
 Team Member: QA Engineer 2
