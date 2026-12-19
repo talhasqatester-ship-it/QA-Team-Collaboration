@@ -1,0 +1,7 @@
+TC_LOGIN_001
+Title: Verify login with valid credentials
+Expected Result: User should successfully log in.
+
+TC_LOGIN_002
+Title: Verify login with an incorrect password
+Expected Result: An appropriate error message should appear.
