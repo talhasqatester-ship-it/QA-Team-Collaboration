@@ -17,3 +17,5 @@ while testing an e-commerce website.
 To practice test case documentation, bug reporting,
 version control, and team collaboration
 Created by: Talha Zahid
+
+Team Member: QA Engineer 2
